@@ -6,7 +6,7 @@ I have 5+ years of experience developing banking and financial applications in J
 
 A theme runs through my projects: **systems whose outputs can be trusted and checked**, from human-reviewed AI decisions with full audit trails to data pipelines that prove where every record came from.
 
-🎓 Completed my Master's from AUT in November 2026, and available for full-time roles in New Zealand from December 2026.
+🎓 Completed my Master's from AUT in November 2026, and available now for full-time roles in New Zealand.
 
 ---
 
@@ -17,6 +17,12 @@ A theme runs through my projects: **systems whose outputs can be trusted and che
 **Next.js · TypeScript · PostgreSQL · Prisma · Claude API · GitHub Actions**
 
 An anti-money-laundering investigation app with five configurable detection rules, an AI agent that gathers evidence using read-only tools, human review with supervisor escalation, and a full audit trail. Includes CI with tests on every change, and continuous deployment. Synthetic data only.
+
+### [NZ electricity data pipeline](https://github.com/pravijad/nz-electricity-pipeline) · In progress
+
+**Python · PostgreSQL · Docker · pytest**
+
+A daily data pipeline for New Zealand grid demand and weather. Idempotent extractors have backfilled 5 years of Electricity Authority and Open-Meteo data, logging every file's SHA-256 fingerprint in PostgreSQL, so unchanged files are skipped and reissued ones are kept as new versions. Next: dbt models, Airflow scheduling and Azure deployment.
 
 ### [alcoa-scraping: data integrity for web scraping](https://github.com/pravijad/alcoa-scraping)
 
@@ -48,7 +54,7 @@ A booking app for a swim school. Parents enrol swimmers and get make-up credits 
 | Backend | Spring Boot, Hibernate, Node.js, Express, RESTful APIs, Prisma |
 | Frontend | React, Next.js, HTML |
 | Data | PostgreSQL, Oracle, SQL Server, Hadoop, Hive, Spark, Kafka |
-| Cloud & DevOps | Microsoft Azure, AWS, Terraform, GitHub Actions, Vercel |
+| Cloud & DevOps | Microsoft Azure, AWS, Terraform, Docker, GitHub Actions, Vercel |
 | AI & ML | Claude API with tool use, RAG, TensorFlow/Keras, scikit-learn, pandas |
 
 ---
@@ -57,7 +63,7 @@ A booking app for a swim school. Parents enrol swimmers and get make-up credits 
 
 - **Alyrt**, Auckland (2026): full-stack developer, industry project. Built APIs and data flows between AI services and the interface, keeping forecasts grounded in live financial data.  
 - **IDBI Intech**, India (2011–2016): software developer on banking systems for State Bank of India, IDBI Bank and the Reserve Bank of India.  
-- **Education:** Master of Computer and Information Sciences, AUT (completing 2026). Bachelor of Computer Engineering, University of Mumbai.
+- **Education:** Master of Computer and Information Sciences, AUT (2026). Bachelor of Computer Engineering, University of Mumbai.
 
 ---
 
