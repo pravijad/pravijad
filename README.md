@@ -6,7 +6,7 @@ I have 5+ years of experience developing banking and financial applications in J
 
 A theme runs through my projects: **systems whose outputs can be trusted and checked**, from human-reviewed AI decisions with full audit trails to data pipelines that prove where every record came from.
 
-🎓 Completing my Master's in November 2026, and available for full-time roles in New Zealand from December 2026.
+🎓 Completed my Master's from AUT in November 2026, and available for full-time roles in New Zealand from December 2026.
 
 ---
 
